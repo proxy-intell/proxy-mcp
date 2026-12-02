@@ -111,6 +111,25 @@ The [self-hosted servers](#related) cover one platform each and need your own Sc
 
 Connecting a user to ad library data? Use `https://mcp.useproxy.dev/mcp?ref=proxy-mcp` (streamable HTTP, OAuth on first connect, no API keys). Headless agent with no browser: [useproxy.dev/auth.md](https://useproxy.dev/auth.md). Setup for every client: [useproxy.dev/llms.txt](https://useproxy.dev/llms.txt).
 
+## Agent skills
+
+The same research methods ship as agent skills (`SKILL.md`):
+
+- [Competitor ad teardown](https://useproxy.dev/playbooks/competitor-ad-teardown?utm_source=github&utm_medium=readme&utm_campaign=proxy-mcp): angles, hooks, offers, formats and gaps
+- [Ad script writing](https://useproxy.dev/playbooks/ad-script-writing?utm_source=github&utm_medium=readme&utm_campaign=proxy-mcp): original scripts on structures that have run for months
+- [Winning product research](https://useproxy.dev/playbooks/winning-product-research?utm_source=github&utm_medium=readme&utm_campaign=proxy-mcp): products other stores are scaling with ads
+- [Product validation](https://useproxy.dev/playbooks/product-validation?utm_source=github&utm_medium=readme&utm_campaign=proxy-mcp): go or no-go on a product, niche or market
+- [Digital offer research](https://useproxy.dev/playbooks/digital-offer-research?utm_source=github&utm_medium=readme&utm_campaign=proxy-mcp): courses and info offers that keep paying for ads
+- [Who is advertising](https://useproxy.dev/playbooks/who-is-advertising?utm_source=github&utm_medium=readme&utm_campaign=proxy-mcp): which businesses on a list run ads, with an opener
+- [Brand ad audit](https://useproxy.dev/playbooks/brand-ad-audit?utm_source=github&utm_medium=readme&utm_campaign=proxy-mcp): one brand against category leaders, for a pitch
+- [Ad swipe file](https://useproxy.dev/playbooks/ad-swipe-file?utm_source=github&utm_medium=readme&utm_campaign=proxy-mcp): references grouped by visual pattern
+- [Landing page teardown](https://useproxy.dev/playbooks/landing-page-teardown?utm_source=github&utm_medium=readme&utm_campaign=proxy-mcp): the pages long-running ads send traffic to
+- [Holiday ad campaigns](https://useproxy.dev/playbooks/holiday-ad-campaigns?utm_source=github&utm_medium=readme&utm_campaign=proxy-mcp): what brands ran for a season, week by week
+- [Competitor ad watch](https://useproxy.dev/playbooks/competitor-ad-watch?utm_source=github&utm_medium=readme&utm_campaign=proxy-mcp): what competitors launched, dropped and kept
+- [Creative brief contact sheet](https://useproxy.dev/playbooks/creative-brief-contact-sheet?utm_source=github&utm_medium=readme&utm_campaign=proxy-mcp): a brief with its reference ads on one grid
+
+Install them with the [Claude plugin](https://github.com/proxy-intell/claude-plugin), the [Cursor plugin](https://github.com/proxy-intell/cursor-plugin) or the [agent plugins](https://github.com/proxy-intell/proxy-agent-plugins) (Hermes, OpenClaw), or fetch them from the [skills index](https://useproxy.dev/.well-known/agent-skills/index.json).
+
 ## Related
 
 - [Claude plugin](https://github.com/proxy-intell/claude-plugin) and [Cursor plugin](https://github.com/proxy-intell/cursor-plugin) with the playbooks as skills
