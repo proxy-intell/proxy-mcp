@@ -1,6 +1,8 @@
 [![Proxy: ad library MCP for Meta, Google, LinkedIn and TikTok](assets/banner.png)](https://useproxy.dev/?utm_source=github&utm_medium=readme&utm_campaign=proxy-mcp)
 
 # Proxy: Ad Library MCP Server for Meta, Google, LinkedIn and TikTok
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-proxy-intell-proxy-mcp-daee52b8/badge.svg)](https://www.tensorblock.co/mcp/servers/github-proxy-intell-proxy-mcp-daee52b8)
+
 
 [![smithery badge](https://smithery.ai/badge/useproxy/proxy)](https://smithery.ai/servers/useproxy/proxy)
 
