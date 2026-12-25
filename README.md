@@ -1,6 +1,8 @@
 [![Proxy: ad library MCP for Meta, Google, LinkedIn and TikTok](assets/banner.png)](https://useproxy.dev/?utm_source=github&utm_medium=readme&utm_campaign=proxy-mcp)
 
 # Proxy: Ad Library MCP Server for Meta, Google, LinkedIn and TikTok
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-proxy-intell-proxy-mcp-daee52b8/badge.svg)](https://www.tensorblock.co/mcp/servers/github-proxy-intell-proxy-mcp-daee52b8)
+
 
 **Proxy (useproxy.dev) is a free, hosted ad library MCP server.** One connection gives Claude, ChatGPT, Cursor or any MCP client live ads from the **Meta Ad Library** (Facebook, Instagram), **Google Ads Transparency Center** (Search, Display, YouTube), **LinkedIn Ad Library** and **TikTok Ad Library** (EU). See what any brand or competitor is running right now, search ads by keyword, analyze image and video creatives, pull trending organic TikTok and Instagram videos, and turn it all into scripts, teardowns and briefs. No API keys and no scraping setup: sign in once with OAuth.
 
