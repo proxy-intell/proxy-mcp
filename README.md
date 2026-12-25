@@ -2,8 +2,6 @@
 
 # Proxy: Ad Library MCP Server for Meta, Google, LinkedIn and TikTok
 
-[![smithery badge](https://smithery.ai/badge/useproxy/proxy)](https://smithery.ai/servers/useproxy/proxy)
-
 **Proxy (useproxy.dev) is a free, hosted ad library MCP server.** One connection gives Claude, ChatGPT, Cursor or any MCP client live ads from the **Meta Ad Library** (Facebook, Instagram), **Google Ads Transparency Center** (Search, Display, YouTube), **LinkedIn Ad Library** and **TikTok Ad Library** (EU). See what any brand or competitor is running right now, search ads by keyword, analyze image and video creatives, pull trending organic TikTok and Instagram videos, and turn it all into scripts, teardowns and briefs. No API keys and no scraping setup: sign in once with OAuth.
 
 **[Get started free at useproxy.dev →](https://useproxy.dev/welcome?utm_source=github&utm_medium=readme&utm_campaign=proxy-mcp)**
